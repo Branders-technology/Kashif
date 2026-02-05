@@ -1,0 +1,7 @@
+{
+  "name": "Kashif Jordan Radar",
+  "description": "High-performance radar detector application for the Jordanian market with real-time GPS speedometer, noise-filtered tracking, and modern glassmorphic interface.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
